@@ -1,0 +1,11 @@
+<h1>Forex Signals</h1>
+<p id="signal">Loading...</p>
+
+<script>
+fetch("http://127.0.0.1:5000/signal")
+.then(res => res.json())
+.then(data => {
+  document.getElementById("signal").innerText =
+    data.pair + " = " + data.signal;
+});
+</script>
